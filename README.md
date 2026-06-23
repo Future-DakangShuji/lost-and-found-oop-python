@@ -34,5 +34,5 @@ Lai Wei
 
 ## Notes
 
-The original file name was 失物招领.ipynb.  
+The original file name was Lost and Found.ipynb.  
 It was renamed to lost_and_found.ipynb for better GitHub compatibility.
